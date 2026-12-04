@@ -1,4 +1,4 @@
-# Dehaze-GaussianImage
+# 🔥🔥🔥 Dehaze-GaussianImage
 
 **Dehaze-GaussianImage: Zero-shot dehazing via Explicit 2D Gaussian splatting representation**
 
